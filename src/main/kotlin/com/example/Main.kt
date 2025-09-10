@@ -2,7 +2,5 @@
 package com.example
 
 fun main() {
-    println("Hello, Kotlin with Make!")
-    println("Okay")
-    println("Okay")
+    println("Hello, Kotlin!")
 }
